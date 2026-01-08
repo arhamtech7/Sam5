@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Bilal | Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0d9488; 
+            --dark: #0f172a;    
+            --light: #f8fafc;   
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        /* Hero Section with Low Opacity Background */
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background-color: #000;
+            margin-top: 60px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            padding: 0 10%;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-content h1 span { color: var(--primary); }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-weight: 300;
+        }
+
+        /* Sections */
+        section { padding: 80px 10%; }
+        .section-title { margin-bottom: 3rem; text-align: center; }
+        .section-title h2 { font-size: 2rem; color: var(--dark); border-bottom: 3px solid var(--primary); display: inline-block; padding-bottom: 5px; }
+
+        /* Grid Layouts */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        .experience-item { margin-bottom: 2rem; border-left: 3px solid var(--primary); padding-left: 20px; }
+        .date-badge { font-size: 0.85rem; color: var(--primary); font-weight: 600; display: block; margin-bottom: 5px; }
+
+        .skills-container { background: var(--dark); color: white; border-radius: 15px; padding: 3rem; }
+        .skill-list { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+        .skill-list li { background: rgba(255,255,255,0.1); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem; }
+
+        footer { background: white; text-align: center; padding: 2rem; border-top: 1px solid #e2e8f0; }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            section { padding: 50px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Muhammad Bilal</div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>MUHAMMAD <span>BILAL</span></h1>
+            <p>BSIT Graduate | Data Specialist | Web Developer & Graphic Designer</p>
+        </div>
+    </section>
+
+    <section id="summary">
+        <div class="section-title"><h2>Professional Summary</h2></div>
+        <p style="text-align: center; max-width: 900px; margin: 0 auto;">Results-driven BSIT graduate with hands-on experience in data collection, entry, and digital solutions. Skilled in conducting large-scale socio-economic surveys, managing accurate data records, and performing analytical reporting for government projects.</p>
+    </section>
+
+    <section id="experience" style="background: #f1f5f9;">
+        <div class="section-title"><h2>Experience</h2></div>
+        <div class="experience-item">
+            <span class="date-badge">July 2022 - Present</span>
+            <h3>Freelancer</h3>
+            <p><strong>Fiverr, Upwork, Freelancer.com</strong></p>
+            <ul>
+                <li>Developed responsive websites ensuring seamless user interface & functional performance.</li>
+                <li>Designed professional graphics and brand visuals tailored to client requirements.</li>
+                <li>Communicated with global clients to deliver high-quality digital solutions.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-badge">July 2025 - Dec 2025</span>
+            <h3>Enumerator</h3>
+            <p><strong>Urban Unit Punjab Socio-Economic Registration (PSER) Project</strong></p>
+            <ul>
+                <li>Conducted field surveys and accurately recorded household socio-economic data.</li>
+                <li>Verified collected information to eliminate data entry discrepancies.</li>
+                <li>Utilized digital tools for daily field data entries.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <span class="date-badge">Jan 2025 - March 2025</span>
+            <h3>Data Entry Operator</h3>
+            <p><strong>Chief Minister Punjab Ramzan Nigehban Scheme Survey</strong></p>
+            <ul>
+                <li>Entered beneficiary details into official software systems with precision.</li>
+                <li>Verified records to prevent data duplication and ensure reliable reporting.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="section-title"><h2>Education</h2></div>
+        <div class="grid">
+            <div class="card">
+                <h3>BSIT (Information Technology)</h3>
+                <p>University of Sargodha, Pakistan</p>
+                <span class="date-badge">Graduated Sep 2022</span>
+            </div>
+            <div class="card">
+                <h3>Intermediate FSc</h3>
+                <p>Noble Science College (BISE Sargodha)</p>
+                <span class="date-badge">Completed Sep 2017</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="skills-container">
+            <h2 style="margin-bottom: 1.5rem;">Technical & Professional Skills</h2>
+            <ul class="skill-list">
+                <li>Web Development</li><li>Graphic Design</li><li>Data Management</li><li>Survey Coordination</li>
+                <li>Information Analysis</li><li>Project Reporting</li><li>Database Entry</li><li>Quality Assurance</li>
+                <li>Technical Support</li><li>Digital Solutions</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title"><h2>Contact Information</h2></div>
+        <div class="grid" style="text-align: center;">
+            <div class="card">
+                <p><strong>Phone</strong><br>+92 309 6916088<br>+92 347 7278088</p>
+            </div>
+            <div class="card">
+                <p><strong>Email</strong><br>bilalarham3233@gmail.com</p>
+            </div>
+            <div class="card">
+                <p><strong>Address</strong><br>Wan Bhachran, Mianwali</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Bilal. Built for Professional Excellence.</p>
+    </footer>
+
+</body>
+</html>
